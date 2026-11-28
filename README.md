@@ -16,7 +16,7 @@ Predecir la probabilidad de abandono (*churn*) de clientes de tarjetas de crédi
 2. **Modelo Lineal:** `LogisticRegression` (`class_weight="balanced"`).
 3. **Modelo No Lineal (Seleccionado):** `RandomForestClassifier` (`class_weight="balanced"`), logrando el mejor equilibrio entre precisión ($0.938$), recall ($0.748$) y F1-score ($0.832$).
 
-## Integrantes — Grupo 01
+## Integrantes — Grupo XX
 * Issel Cruz
 * Nicolas
 
