@@ -17,8 +17,8 @@ Predecir la probabilidad de abandono (*churn*) de clientes de tarjetas de crédi
 3. **Modelo No Lineal (Seleccionado):** `RandomForestClassifier` (`class_weight="balanced"`), logrando el mejor equilibrio entre precisión ($0.938$), recall ($0.748$) y F1-score ($0.832$).
 
 ## Integrantes — Grupo 01
-* [Nombre Integrante 1]
-* [Nombre Integrante 2]
+* Issel Cruz
+* Nicolas
 
 ## Ejecución
 1. Abrir el archivo `.ipynb` en **Google Colab**.
