@@ -2,7 +2,7 @@
 
 # Predicción de Abandono de Clientes (Churn) — Metodología CRISP-DM
 
-Proyecto final de modelamiento y evaluación de Machine Learning desarrollado bajo la metodología **CRISP-DM** para la asignatura **IEI097 (Grupo 01)**.
+Proyecto final de modelamiento y evaluación de Machine Learning desarrollado bajo la metodología **CRISP-DM** para la asignatura **IEI097 (Grupo XX)**.
 
 ## Objetivo del proyecto
 Predecir la probabilidad de abandono (*churn*) de clientes de tarjetas de crédito mediante un flujo reproducible que abarca exploración de datos (EDA), preprocesamiento sin fuga de datos (`Pipeline`), entrenamiento comparativo de tres modelos y trazabilidad de experimentos en **MLflow**.
